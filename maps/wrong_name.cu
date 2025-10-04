@@ -1,0 +1,19 @@
+NO ./textures/bricks.xpm
+SO  ./textures/note_block.xpm
+WE  ./textures/emerald.xpm
+EA ./textures/red_bricks.xpm
+F0,0,0
+C 255,5,1
+
+1111111
+1000001
+1000001
+100000111111
+100000000001
+10S000000001
+100000000001
+100000000001
+111110000001
+    10000001
+    10000001
+    11111111

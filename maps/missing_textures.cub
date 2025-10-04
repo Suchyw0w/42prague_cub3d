@@ -1,0 +1,11 @@
+
+EA ./textures/red_bricks.xpm
+WE  ./textures/dark_prismarine.xpm
+SO  ./textures/note_block.xpm
+
+F 255,255,255
+C 255,255,255
+
+111
+1N1
+111
